@@ -1,0 +1,2 @@
+<!-- Insérer cette ligne dans le bloc syscheck existant de l’agent. -->
+<directories realtime="yes">/opt/wazuh-lab</directories>
