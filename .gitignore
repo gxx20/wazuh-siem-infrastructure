@@ -1,0 +1,23 @@
+# Secrets et fichiers produits par les assistants
+.env*
+*.env
+*password*
+*token*
+*.pem
+*.crt
+*.key
+*.p12
+*.pfx
+*.jks
+*.tar*
+*.zip
+*.log
+*.bak
+*.vmdk
+*.vmx
+*.iso
+*.csv
+*.jsonl
+ossec.conf
+wazuh-install*
+.vscode/
