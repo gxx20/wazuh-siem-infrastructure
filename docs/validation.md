@@ -50,4 +50,8 @@ Le référentiel CIS Ubuntu Linux 24.04 LTS v1.0.0 compte 279 contrôles. Le cal
 
 ## Contrôle après les essais
 
-Supprimer uniquement le compte temporaire créé pour le test sur AGENT01. Conserver le répertoire surveillé vide. Sur chaque VM, exécuter `sudo bash scripts/controle.sh` depuis une copie du dépôt. Le script contrôle les services locaux et, sur le clone, la connexion et l’absence du compte, du fichier et du jeton. Les résultats après nettoyage restent à confirmer.
+Le 22 décembre 2026, j’ai vérifié les deux machines depuis leurs sessions SSH. Sur AGENT01, le compte temporaire `wazuh-test` et le fichier `/root/wazuh-token` avaient disparu. Le répertoire surveillé `/opt/wazuh-lab` était vide. Le service `wazuh-agent` était actif, activé au démarrage et connecté au Manager.
+
+Sur WAZUH01, les services Manager, Indexer et Dashboard étaient tous actifs. La partition racine disposait de 92 Gio libres. Il restait 1,7 Gio de RAM disponible et 890 Mio de swap étaient utilisés. Ce relevé confirme le fonctionnement du laboratoire à la fin des tests. La stabilité à long terme reste à évaluer.
+
+Pour répéter ces contrôles sur chaque VM, lancer `sudo bash scripts/controle.sh` depuis une copie du dépôt. Les vérifications initiales ont été réalisées manuellement.
